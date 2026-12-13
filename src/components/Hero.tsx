@@ -25,19 +25,11 @@ export default function Hero() {
             <p className="mt-6 text-slate-600 leading-relaxed max-w-lg">
               {isFr ? (
                 <>
-                  Étudiant en <strong>Master Génie Logiciel</strong> /
-                  Développeur Full-Stack.
-                  <br />
-                  Actuellement à la recherche d’une{" "}
-                  <strong>opportunité de stage</strong>.
+                  &Agrave; la recherche d'un <strong>CDI</strong> &agrave; partir de fin janvier 2027.
                 </>
               ) : (
                 <>
-                  Graduate student in <strong>Software Engineering</strong> /
-                  Full-Stack Developer.
-                  <br />
-                  Currently looking for an{" "}
-                  <strong>internship opportunity</strong>.
+                  Seeking a <strong>full-time position</strong> from late January 2027.
                 </>
               )}
             </p>
@@ -85,7 +77,7 @@ export default function Hero() {
               {isFr ? "← Retour au portfolio" : "← Back to portfolio"}
             </button>
             <a
-              href="/cv.pdf"
+              href="/Mahamat_ABBAKABIR_CV.pdf"
               download
               className="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700"
             >
@@ -94,7 +86,7 @@ export default function Hero() {
           </div>
           <div className="flex-1 overflow-auto p-4">
             <embed
-              src="/cv.pdf"
+              src="/Mahamat_ABBAKABIR_CV.pdf"
               type="application/pdf"
               className="w-full h-full"
             />

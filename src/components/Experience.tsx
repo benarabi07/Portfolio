@@ -1,5 +1,6 @@
-import logoWenaklabs from "../assets/logos/Wenaklabs.png";
+﻿import logoWenaklabs from "../assets/logos/Wenaklabs.png";
 import logoChadhub from "../assets/logos/CHADHUBDIGI.jpg";
+import logoBred from "../assets/logos/logobred.jpg";
 import { useLanguage } from "../i18n";
 
 export default function Experience() {
@@ -125,28 +126,30 @@ export default function Experience() {
   const bredExperiences = isFr
     ? [
         {
-          title: "Developpeur Full-Stack",
+          title: "Développeur Full-Stack",
           type: "Stage de fin d'etudes",
-          year: "07/2026 - 12/2026",
+          year: "07/2026 – aujourd’hui",
           company: "BRED Banque Populaire",
-          logo: "",
+          logo: logoBred,
           description:
-            "Stage au sein du service Financements Retail, sur les projets de la feuille de route Financements.",
+            "Accompagnement des collaborateurs du service Financements Retail dans la réalisation des projets de la feuille de route Financements.",
           tasks: [
-            "Developpement de composants Java et Angular",
-            "Conception de micro-services et de requetes SQL",
-            "Developpement front-end Angular et back-end Java",
-            "Ecriture de tests unitaires",
-            "Participation aux ateliers de cadrage avec les equipes metier",
-            "Participation aux rituels agiles de l'equipe",
+            "Migration d’une application historique Struts vers une architecture moderne basée sur Spring Boot et Angular",
+            "Développement des couches Repository, Service et Controller",
+            "Conception et développement de composants front-end avec Angular et PrimeNG",
+            "Participation à des sprints de trois semaines au sein d’une équipe de 13 développeurs",
           ],
           stack: [
             "Java",
+            "Spring Boot",
             "Angular",
-            "SQL",
-            "Microservices",
-            "Tests unitaires",
-            "Agile",
+            "PrimeNG",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "PostgreSQL",
+            "OAuth2",
+            "Jenkins",
           ],
           architecture: "Microservices",
         },
@@ -154,32 +157,33 @@ export default function Experience() {
     : [
         {
           title: "Full-Stack Developer",
-          type: "End-of-studies internship",
-          year: "07/2026 - 12/2026",
+          type: "Internship",
+          year: "07/2026 – present",
           company: "BRED Banque Populaire",
-          logo: "",
+          logo: logoBred,
           description:
-            "Internship within the Retail Financing team, contributing to the Financing roadmap projects.",
+            "Supporting the Retail Financing team with projects on the Financing roadmap.",
           tasks: [
-            "Developed Java and Angular components",
-            "Designed microservices and SQL queries",
-            "Developed Angular front-end and Java back-end components",
-            "Wrote unit tests",
-            "Participated in scoping workshops with business teams",
-            "Participated in the team's agile ceremonies",
+            "Migrated a legacy Struts application to a modern Spring Boot and Angular architecture",
+            "Developed the Repository, Service and Controller application layers",
+            "Designed and built front-end components with Angular and PrimeNG",
+            "Worked in three-week sprints as part of a 13-developer team",
           ],
           stack: [
             "Java",
+            "Spring Boot",
             "Angular",
-            "SQL",
-            "Microservices",
-            "Unit testing",
-            "Agile",
+            "PrimeNG",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "PostgreSQL",
+            "OAuth2",
+            "Jenkins",
           ],
           architecture: "Microservices",
         },
       ];
-
   return (
     <section
       id="experience"
@@ -194,12 +198,12 @@ export default function Experience() {
             key={`${exp.company}-${exp.year}`}
             className={`relative flex flex-col gap-5 overflow-hidden rounded-2xl border bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-7 ${index === 0 ? "border-sky-200 shadow-sky-100/70 lg:col-span-2" : "border-slate-200/80 hover:border-sky-200"}`}
           >
-            <div className="mb-2 flex min-h-16 justify-center">
+            <div className="mb-2 flex h-16 items-center justify-center">
               {exp.logo ? (
                 <img
                   src={exp.logo}
                   alt={exp.company}
-                  className="h-14 max-w-40 object-contain"
+                  className={`h-14 w-36 object-contain ${exp.company === "Chadhubdigit" ? "object-cover [object-position:center_60%]" : ""}`}
                 />
               ) : (
                 <span className="flex min-h-14 items-center text-xl font-bold tracking-tight text-[#e30613] sm:text-2xl">
@@ -216,7 +220,7 @@ export default function Experience() {
               </span>
             </div>
             <p className="text-sm font-medium text-slate-500">
-              {exp.company} · {exp.year}
+              {exp.company} {exp.year}
             </p>
             <p className="text-sm leading-6 text-slate-600">
               {exp.description}
